@@ -6,7 +6,7 @@
 
 👉 **[下载最新版福哒哒](https://github.com/JoeSangAI/fudada-codex-pet/releases/latest)**
 
-![福哒哒动画总览](preview/contact-sheet.png)
+![福哒哒动画总览](contact-sheet.png)
 
 ## 下载与安装
 
